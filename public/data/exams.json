@@ -1,31 +1,60 @@
 [
   {
     "id": "mod-react-basic-exam-1",
-    "slug": "final-exam",
-    "title": "React 入门与项目实战 核心期末综合自测",
-    "summary": "全面检验您对 React 入门与项目实战 所有阶段知识体系的掌握程度。",
+    "slug": "basic-exam",
+    "title": "React 入门与项目实战 基础入门测验",
+    "summary": "覆盖 JSX 语法、useState、props 数据流与组件命名规范等入门必备考点。",
     "difficulty": "easy",
     "questionIds": [
       "mod-react-basic-q-1",
       "mod-react-basic-q-2",
       "mod-react-basic-q-3",
-      "mod-react-basic-q-4",
-      "mod-react-basic-q-5",
-      "mod-react-basic-q-6"
+      "mod-react-basic-q-15",
+      "mod-react-basic-q-16",
+      "mod-react-basic-q-19",
+      "mod-react-basic-q-22",
+      "mod-react-basic-q-23"
     ],
-    "timeLimitMinutes": 60,
+    "timeLimitMinutes": 15,
     "passingScore": 60
   },
   {
     "id": "mod-react-basic-exam-2",
-    "slug": "basic-exam",
-    "title": "React 入门与项目实战 基础概念快速评估",
-    "summary": "针对核心基础概念的摸底评估，题目精炼。",
-    "difficulty": "easy",
+    "slug": "advanced-exam",
+    "title": "React 入门与项目实战 进阶强化测验",
+    "summary": "聚焦 useEffect 副作用、受控组件、Context 共享、路由与不可变更新等核心进阶主题。",
+    "difficulty": "medium",
     "questionIds": [
-      "mod-react-basic-q-1",
-      "mod-react-basic-q-2",
-      "mod-react-basic-q-3"
+      "mod-react-basic-q-4",
+      "mod-react-basic-q-5",
+      "mod-react-basic-q-6",
+      "mod-react-basic-q-8",
+      "mod-react-basic-q-9",
+      "mod-react-basic-q-10",
+      "mod-react-basic-q-11",
+      "mod-react-basic-q-12",
+      "mod-react-basic-q-13",
+      "mod-react-basic-q-20"
+    ],
+    "timeLimitMinutes": 25,
+    "passingScore": 60
+  },
+  {
+    "id": "mod-react-basic-exam-3",
+    "slug": "comprehensive-exam",
+    "title": "React 入门与项目实战 综合模拟考试",
+    "summary": "综合考查状态快照、Hooks 规则、渲染优化、批处理与协调机制，模拟真实面试与实战难度。",
+    "difficulty": "hard",
+    "questionIds": [
+      "mod-react-basic-q-4",
+      "mod-react-basic-q-7",
+      "mod-react-basic-q-13",
+      "mod-react-basic-q-14",
+      "mod-react-basic-q-17",
+      "mod-react-basic-q-18",
+      "mod-react-basic-q-20",
+      "mod-react-basic-q-21",
+      "mod-react-basic-q-24"
     ],
     "timeLimitMinutes": 30,
     "passingScore": 60
