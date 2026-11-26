@@ -17,7 +17,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例1"
+    "slug": "计数器组件-—-案例1",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-002",
@@ -37,7 +38,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例2"
+    "slug": "todo-list-—-案例2",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-003",
@@ -57,7 +59,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例3"
+    "slug": "商品卡片-—-案例3",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-004",
@@ -77,7 +80,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例4"
+    "slug": "搜索框-—-案例4",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-005",
@@ -97,7 +101,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例5"
+    "slug": "标签筛选-—-案例5",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-006",
@@ -117,7 +122,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例6"
+    "slug": "分页列表-—-案例6",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-007",
@@ -137,7 +143,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例7"
+    "slug": "modal弹窗-—-案例7",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-008",
@@ -157,7 +164,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例8"
+    "slug": "表单校验-—-案例8",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-009",
@@ -177,7 +185,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例9"
+    "slug": "登录页-—-案例9",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-010",
@@ -197,7 +206,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例10"
+    "slug": "注册页-—-案例10",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-011",
@@ -217,7 +227,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例11"
+    "slug": "课程列表-—-案例11",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-012",
@@ -237,7 +248,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例12"
+    "slug": "课程详情-—-案例12",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-013",
@@ -257,7 +269,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例13"
+    "slug": "收藏功能-—-案例13",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-014",
@@ -277,7 +290,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例14"
+    "slug": "localstorage进度保存-—-案例14",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-015",
@@ -297,7 +311,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例15"
+    "slug": "react-router多页面-—-案例15",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-016",
@@ -317,7 +332,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例16"
+    "slug": "静态json数据加载-—-案例16",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-017",
@@ -337,7 +353,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例17"
+    "slug": "zustand收藏夹-—-案例17",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-018",
@@ -357,7 +374,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例18"
+    "slug": "错题本页面-—-案例18",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-019",
@@ -377,7 +395,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例19"
+    "slug": "个人作品集-—-案例19",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-020",
@@ -397,7 +416,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例20"
+    "slug": "仪表盘页面-—-案例20",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-021",
@@ -417,7 +437,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例21"
+    "slug": "github-pages部署-—-案例21",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-022",
@@ -437,7 +458,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例22"
+    "slug": "vite-base错误修复-—-案例22",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-023",
@@ -457,7 +479,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例23"
+    "slug": "react报错debug-—-案例23",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-024",
@@ -477,7 +500,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例24"
+    "slug": "组件重构案例-—-案例24",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-025",
@@ -497,7 +521,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例25"
+    "slug": "小型学习平台实战-—-案例25",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-026",
@@ -517,7 +542,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例26"
+    "slug": "计数器组件-—-案例26",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-027",
@@ -537,7 +563,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例27"
+    "slug": "todo-list-—-案例27",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-028",
@@ -557,7 +584,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例28"
+    "slug": "商品卡片-—-案例28",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-029",
@@ -577,7 +605,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例29"
+    "slug": "搜索框-—-案例29",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-030",
@@ -597,7 +626,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例30"
+    "slug": "标签筛选-—-案例30",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-031",
@@ -617,7 +647,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例31"
+    "slug": "分页列表-—-案例31",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-032",
@@ -637,7 +668,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例32"
+    "slug": "modal弹窗-—-案例32",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-033",
@@ -657,7 +689,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例33"
+    "slug": "表单校验-—-案例33",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-034",
@@ -677,7 +710,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例34"
+    "slug": "登录页-—-案例34",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-035",
@@ -697,7 +731,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例35"
+    "slug": "注册页-—-案例35",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-036",
@@ -717,7 +752,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例36"
+    "slug": "课程列表-—-案例36",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-037",
@@ -737,7 +773,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例37"
+    "slug": "课程详情-—-案例37",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-038",
@@ -757,7 +794,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例38"
+    "slug": "收藏功能-—-案例38",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-039",
@@ -777,7 +815,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例39"
+    "slug": "localstorage进度保存-—-案例39",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-040",
@@ -797,7 +836,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例40"
+    "slug": "react-router多页面-—-案例40",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-041",
@@ -817,7 +857,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例41"
+    "slug": "静态json数据加载-—-案例41",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-042",
@@ -837,7 +878,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例42"
+    "slug": "zustand收藏夹-—-案例42",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-043",
@@ -857,7 +899,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例43"
+    "slug": "错题本页面-—-案例43",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-044",
@@ -877,7 +920,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例44"
+    "slug": "个人作品集-—-案例44",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-045",
@@ -897,7 +941,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例45"
+    "slug": "仪表盘页面-—-案例45",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-046",
@@ -917,7 +962,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例46"
+    "slug": "github-pages部署-—-案例46",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-047",
@@ -937,7 +983,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例47"
+    "slug": "vite-base错误修复-—-案例47",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-048",
@@ -957,7 +1004,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例48"
+    "slug": "react报错debug-—-案例48",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-049",
@@ -977,7 +1025,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例49"
+    "slug": "组件重构案例-—-案例49",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-050",
@@ -997,7 +1046,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例50"
+    "slug": "小型学习平台实战-—-案例50",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-051",
@@ -1017,7 +1067,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例51"
+    "slug": "计数器组件-—-案例51",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-052",
@@ -1037,7 +1088,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例52"
+    "slug": "todo-list-—-案例52",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-053",
@@ -1057,7 +1109,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例53"
+    "slug": "商品卡片-—-案例53",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-054",
@@ -1077,7 +1130,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例54"
+    "slug": "搜索框-—-案例54",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-055",
@@ -1097,7 +1151,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例55"
+    "slug": "标签筛选-—-案例55",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-056",
@@ -1117,7 +1172,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例56"
+    "slug": "分页列表-—-案例56",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-057",
@@ -1137,7 +1193,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例57"
+    "slug": "modal弹窗-—-案例57",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-058",
@@ -1157,7 +1214,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例58"
+    "slug": "表单校验-—-案例58",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-059",
@@ -1177,7 +1235,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例59"
+    "slug": "登录页-—-案例59",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-060",
@@ -1197,7 +1256,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例60"
+    "slug": "注册页-—-案例60",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-061",
@@ -1217,7 +1277,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例61"
+    "slug": "课程列表-—-案例61",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-062",
@@ -1237,7 +1298,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例62"
+    "slug": "课程详情-—-案例62",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-063",
@@ -1257,7 +1319,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例63"
+    "slug": "收藏功能-—-案例63",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-064",
@@ -1277,7 +1340,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例64"
+    "slug": "localstorage进度保存-—-案例64",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-065",
@@ -1297,7 +1361,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例65"
+    "slug": "react-router多页面-—-案例65",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-066",
@@ -1317,7 +1382,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例66"
+    "slug": "静态json数据加载-—-案例66",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-067",
@@ -1337,7 +1403,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例67"
+    "slug": "zustand收藏夹-—-案例67",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-068",
@@ -1357,7 +1424,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例68"
+    "slug": "错题本页面-—-案例68",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-069",
@@ -1377,7 +1445,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例69"
+    "slug": "个人作品集-—-案例69",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-070",
@@ -1397,7 +1466,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例70"
+    "slug": "仪表盘页面-—-案例70",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-071",
@@ -1417,7 +1487,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例71"
+    "slug": "github-pages部署-—-案例71",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-072",
@@ -1437,7 +1508,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例72"
+    "slug": "vite-base错误修复-—-案例72",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-073",
@@ -1457,7 +1529,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例73"
+    "slug": "react报错debug-—-案例73",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-074",
@@ -1477,7 +1550,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例74"
+    "slug": "组件重构案例-—-案例74",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-075",
@@ -1497,7 +1571,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例75"
+    "slug": "小型学习平台实战-—-案例75",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-076",
@@ -1517,7 +1592,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例76"
+    "slug": "计数器组件-—-案例76",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-077",
@@ -1537,7 +1613,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例77"
+    "slug": "todo-list-—-案例77",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-078",
@@ -1557,7 +1634,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例78"
+    "slug": "商品卡片-—-案例78",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-079",
@@ -1577,7 +1655,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例79"
+    "slug": "搜索框-—-案例79",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-080",
@@ -1597,7 +1676,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例80"
+    "slug": "标签筛选-—-案例80",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-081",
@@ -1617,7 +1697,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例81"
+    "slug": "分页列表-—-案例81",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-082",
@@ -1637,7 +1718,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例82"
+    "slug": "modal弹窗-—-案例82",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-083",
@@ -1657,7 +1739,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例83"
+    "slug": "表单校验-—-案例83",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-084",
@@ -1677,7 +1760,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例84"
+    "slug": "登录页-—-案例84",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-085",
@@ -1697,7 +1781,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例85"
+    "slug": "注册页-—-案例85",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-086",
@@ -1717,7 +1802,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例86"
+    "slug": "课程列表-—-案例86",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-087",
@@ -1737,7 +1823,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例87"
+    "slug": "课程详情-—-案例87",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-088",
@@ -1757,7 +1844,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例88"
+    "slug": "收藏功能-—-案例88",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-089",
@@ -1777,7 +1865,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例89"
+    "slug": "localstorage进度保存-—-案例89",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-090",
@@ -1797,7 +1886,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例90"
+    "slug": "react-router多页面-—-案例90",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-091",
@@ -1817,7 +1907,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例91"
+    "slug": "静态json数据加载-—-案例91",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-092",
@@ -1837,7 +1928,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例92"
+    "slug": "zustand收藏夹-—-案例92",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-093",
@@ -1857,7 +1949,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例93"
+    "slug": "错题本页面-—-案例93",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-094",
@@ -1877,7 +1970,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例94"
+    "slug": "个人作品集-—-案例94",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-095",
@@ -1897,7 +1991,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例95"
+    "slug": "仪表盘页面-—-案例95",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-096",
@@ -1917,7 +2012,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例96"
+    "slug": "github-pages部署-—-案例96",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-097",
@@ -1937,7 +2033,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例97"
+    "slug": "vite-base错误修复-—-案例97",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-098",
@@ -1957,7 +2054,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例98"
+    "slug": "react报错debug-—-案例98",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-099",
@@ -1977,7 +2075,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例99"
+    "slug": "组件重构案例-—-案例99",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-100",
@@ -1997,7 +2096,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例100"
+    "slug": "小型学习平台实战-—-案例100",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-101",
@@ -2017,7 +2117,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例101"
+    "slug": "计数器组件-—-案例101",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-102",
@@ -2037,7 +2138,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例102"
+    "slug": "todo-list-—-案例102",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-103",
@@ -2057,7 +2159,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例103"
+    "slug": "商品卡片-—-案例103",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-104",
@@ -2077,7 +2180,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例104"
+    "slug": "搜索框-—-案例104",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-105",
@@ -2097,7 +2201,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例105"
+    "slug": "标签筛选-—-案例105",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-106",
@@ -2117,7 +2222,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例106"
+    "slug": "分页列表-—-案例106",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-107",
@@ -2137,7 +2243,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例107"
+    "slug": "modal弹窗-—-案例107",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-108",
@@ -2157,7 +2264,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例108"
+    "slug": "表单校验-—-案例108",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-109",
@@ -2177,7 +2285,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例109"
+    "slug": "登录页-—-案例109",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-110",
@@ -2197,7 +2306,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例110"
+    "slug": "注册页-—-案例110",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-111",
@@ -2217,7 +2327,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例111"
+    "slug": "课程列表-—-案例111",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-112",
@@ -2237,7 +2348,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例112"
+    "slug": "课程详情-—-案例112",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-113",
@@ -2257,7 +2369,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例113"
+    "slug": "收藏功能-—-案例113",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-114",
@@ -2277,7 +2390,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例114"
+    "slug": "localstorage进度保存-—-案例114",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-115",
@@ -2297,7 +2411,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例115"
+    "slug": "react-router多页面-—-案例115",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-116",
@@ -2317,7 +2432,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例116"
+    "slug": "静态json数据加载-—-案例116",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-117",
@@ -2337,7 +2453,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例117"
+    "slug": "zustand收藏夹-—-案例117",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-118",
@@ -2357,7 +2474,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例118"
+    "slug": "错题本页面-—-案例118",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-119",
@@ -2377,7 +2495,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例119"
+    "slug": "个人作品集-—-案例119",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-120",
@@ -2397,7 +2516,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例120"
+    "slug": "仪表盘页面-—-案例120",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-121",
@@ -2417,7 +2537,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例121"
+    "slug": "github-pages部署-—-案例121",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-122",
@@ -2437,7 +2558,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例122"
+    "slug": "vite-base错误修复-—-案例122",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-123",
@@ -2457,7 +2579,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例123"
+    "slug": "react报错debug-—-案例123",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-124",
@@ -2477,7 +2600,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例124"
+    "slug": "组件重构案例-—-案例124",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-125",
@@ -2497,7 +2621,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例125"
+    "slug": "小型学习平台实战-—-案例125",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-126",
@@ -2517,7 +2642,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例126"
+    "slug": "计数器组件-—-案例126",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-127",
@@ -2537,7 +2663,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例127"
+    "slug": "todo-list-—-案例127",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-128",
@@ -2557,7 +2684,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例128"
+    "slug": "商品卡片-—-案例128",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-129",
@@ -2577,7 +2705,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例129"
+    "slug": "搜索框-—-案例129",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-130",
@@ -2597,7 +2726,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例130"
+    "slug": "标签筛选-—-案例130",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-131",
@@ -2617,7 +2747,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例131"
+    "slug": "分页列表-—-案例131",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-132",
@@ -2637,7 +2768,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例132"
+    "slug": "modal弹窗-—-案例132",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-133",
@@ -2657,7 +2789,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例133"
+    "slug": "表单校验-—-案例133",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-134",
@@ -2677,7 +2810,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例134"
+    "slug": "登录页-—-案例134",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-135",
@@ -2697,7 +2831,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例135"
+    "slug": "注册页-—-案例135",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-136",
@@ -2717,7 +2852,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例136"
+    "slug": "课程列表-—-案例136",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-137",
@@ -2737,7 +2873,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例137"
+    "slug": "课程详情-—-案例137",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-138",
@@ -2757,7 +2894,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例138"
+    "slug": "收藏功能-—-案例138",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-139",
@@ -2777,7 +2915,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例139"
+    "slug": "localstorage进度保存-—-案例139",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-140",
@@ -2797,7 +2936,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例140"
+    "slug": "react-router多页面-—-案例140",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-141",
@@ -2817,7 +2957,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例141"
+    "slug": "静态json数据加载-—-案例141",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-142",
@@ -2837,7 +2978,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例142"
+    "slug": "zustand收藏夹-—-案例142",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-143",
@@ -2857,7 +2999,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例143"
+    "slug": "错题本页面-—-案例143",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-144",
@@ -2877,7 +3020,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例144"
+    "slug": "个人作品集-—-案例144",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-145",
@@ -2897,7 +3041,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例145"
+    "slug": "仪表盘页面-—-案例145",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-146",
@@ -2917,7 +3062,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例146"
+    "slug": "github-pages部署-—-案例146",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-147",
@@ -2937,7 +3083,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例147"
+    "slug": "vite-base错误修复-—-案例147",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-148",
@@ -2957,7 +3104,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例148"
+    "slug": "react报错debug-—-案例148",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-149",
@@ -2977,7 +3125,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例149"
+    "slug": "组件重构案例-—-案例149",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-150",
@@ -2997,7 +3146,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例150"
+    "slug": "小型学习平台实战-—-案例150",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-151",
@@ -3017,7 +3167,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例151"
+    "slug": "计数器组件-—-案例151",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-152",
@@ -3037,7 +3188,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例152"
+    "slug": "todo-list-—-案例152",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-153",
@@ -3057,7 +3209,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例153"
+    "slug": "商品卡片-—-案例153",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-154",
@@ -3077,7 +3230,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例154"
+    "slug": "搜索框-—-案例154",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-155",
@@ -3097,7 +3251,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例155"
+    "slug": "标签筛选-—-案例155",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-156",
@@ -3117,7 +3272,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例156"
+    "slug": "分页列表-—-案例156",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-157",
@@ -3137,7 +3293,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例157"
+    "slug": "modal弹窗-—-案例157",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-158",
@@ -3157,7 +3314,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例158"
+    "slug": "表单校验-—-案例158",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-159",
@@ -3177,7 +3335,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例159"
+    "slug": "登录页-—-案例159",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-160",
@@ -3197,7 +3356,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例160"
+    "slug": "注册页-—-案例160",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-161",
@@ -3217,7 +3377,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例161"
+    "slug": "课程列表-—-案例161",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-162",
@@ -3237,7 +3398,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例162"
+    "slug": "课程详情-—-案例162",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-163",
@@ -3257,7 +3419,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例163"
+    "slug": "收藏功能-—-案例163",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-164",
@@ -3277,7 +3440,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例164"
+    "slug": "localstorage进度保存-—-案例164",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-165",
@@ -3297,7 +3461,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例165"
+    "slug": "react-router多页面-—-案例165",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-166",
@@ -3317,7 +3482,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例166"
+    "slug": "静态json数据加载-—-案例166",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-167",
@@ -3337,7 +3503,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例167"
+    "slug": "zustand收藏夹-—-案例167",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-168",
@@ -3357,7 +3524,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例168"
+    "slug": "错题本页面-—-案例168",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-169",
@@ -3377,7 +3545,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例169"
+    "slug": "个人作品集-—-案例169",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-170",
@@ -3397,7 +3566,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例170"
+    "slug": "仪表盘页面-—-案例170",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-171",
@@ -3417,7 +3587,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例171"
+    "slug": "github-pages部署-—-案例171",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-172",
@@ -3437,7 +3608,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例172"
+    "slug": "vite-base错误修复-—-案例172",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-173",
@@ -3457,7 +3629,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例173"
+    "slug": "react报错debug-—-案例173",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-174",
@@ -3477,7 +3650,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例174"
+    "slug": "组件重构案例-—-案例174",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-175",
@@ -3497,7 +3671,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例175"
+    "slug": "小型学习平台实战-—-案例175",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-176",
@@ -3517,7 +3692,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例176"
+    "slug": "计数器组件-—-案例176",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-177",
@@ -3537,7 +3713,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例177"
+    "slug": "todo-list-—-案例177",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-178",
@@ -3557,7 +3734,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例178"
+    "slug": "商品卡片-—-案例178",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-179",
@@ -3577,7 +3755,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例179"
+    "slug": "搜索框-—-案例179",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-180",
@@ -3597,7 +3776,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例180"
+    "slug": "标签筛选-—-案例180",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-181",
@@ -3617,7 +3797,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例181"
+    "slug": "分页列表-—-案例181",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-182",
@@ -3637,7 +3818,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例182"
+    "slug": "modal弹窗-—-案例182",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-183",
@@ -3657,7 +3839,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例183"
+    "slug": "表单校验-—-案例183",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-184",
@@ -3677,7 +3860,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例184"
+    "slug": "登录页-—-案例184",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-185",
@@ -3697,7 +3881,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例185"
+    "slug": "注册页-—-案例185",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-186",
@@ -3717,7 +3902,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例186"
+    "slug": "课程列表-—-案例186",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-187",
@@ -3737,7 +3923,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例187"
+    "slug": "课程详情-—-案例187",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-188",
@@ -3757,7 +3944,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例188"
+    "slug": "收藏功能-—-案例188",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-189",
@@ -3777,7 +3965,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例189"
+    "slug": "localstorage进度保存-—-案例189",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-190",
@@ -3797,7 +3986,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例190"
+    "slug": "react-router多页面-—-案例190",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-191",
@@ -3817,7 +4007,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例191"
+    "slug": "静态json数据加载-—-案例191",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-192",
@@ -3837,7 +4028,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例192"
+    "slug": "zustand收藏夹-—-案例192",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-193",
@@ -3857,7 +4049,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例193"
+    "slug": "错题本页面-—-案例193",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-194",
@@ -3877,7 +4070,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例194"
+    "slug": "个人作品集-—-案例194",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-195",
@@ -3897,7 +4091,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例195"
+    "slug": "仪表盘页面-—-案例195",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-196",
@@ -3917,7 +4112,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例196"
+    "slug": "github-pages部署-—-案例196",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-197",
@@ -3937,7 +4133,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例197"
+    "slug": "vite-base错误修复-—-案例197",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-198",
@@ -3957,7 +4154,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例198"
+    "slug": "react报错debug-—-案例198",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-199",
@@ -3977,7 +4175,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例199"
+    "slug": "组件重构案例-—-案例199",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-200",
@@ -3997,7 +4196,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例200"
+    "slug": "小型学习平台实战-—-案例200",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-201",
@@ -4017,7 +4217,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例201"
+    "slug": "计数器组件-—-案例201",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-202",
@@ -4037,7 +4238,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例202"
+    "slug": "todo-list-—-案例202",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-203",
@@ -4057,7 +4259,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例203"
+    "slug": "商品卡片-—-案例203",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-204",
@@ -4077,7 +4280,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例204"
+    "slug": "搜索框-—-案例204",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-205",
@@ -4097,7 +4301,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例205"
+    "slug": "标签筛选-—-案例205",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-206",
@@ -4117,7 +4322,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例206"
+    "slug": "分页列表-—-案例206",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-207",
@@ -4137,7 +4343,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例207"
+    "slug": "modal弹窗-—-案例207",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-208",
@@ -4157,7 +4364,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例208"
+    "slug": "表单校验-—-案例208",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-209",
@@ -4177,7 +4385,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例209"
+    "slug": "登录页-—-案例209",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-210",
@@ -4197,7 +4406,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例210"
+    "slug": "注册页-—-案例210",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-211",
@@ -4217,7 +4427,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例211"
+    "slug": "课程列表-—-案例211",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-212",
@@ -4237,7 +4448,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例212"
+    "slug": "课程详情-—-案例212",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-213",
@@ -4257,7 +4469,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例213"
+    "slug": "收藏功能-—-案例213",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-214",
@@ -4277,7 +4490,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例214"
+    "slug": "localstorage进度保存-—-案例214",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-215",
@@ -4297,7 +4511,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例215"
+    "slug": "react-router多页面-—-案例215",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-216",
@@ -4317,7 +4532,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例216"
+    "slug": "静态json数据加载-—-案例216",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-217",
@@ -4337,7 +4553,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例217"
+    "slug": "zustand收藏夹-—-案例217",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-218",
@@ -4357,7 +4574,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例218"
+    "slug": "错题本页面-—-案例218",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-219",
@@ -4377,7 +4595,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例219"
+    "slug": "个人作品集-—-案例219",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-220",
@@ -4397,7 +4616,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例220"
+    "slug": "仪表盘页面-—-案例220",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-221",
@@ -4417,7 +4637,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现GitHub Pages部署掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "github-pages部署-—-案例221"
+    "slug": "github-pages部署-—-案例221",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-222",
@@ -4437,7 +4658,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现vite base错误修复掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "vite-base错误修复-—-案例222"
+    "slug": "vite-base错误修复-—-案例222",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-223",
@@ -4457,7 +4679,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React报错Debug掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react报错debug-—-案例223"
+    "slug": "react报错debug-—-案例223",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-224",
@@ -4477,7 +4700,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现组件重构案例掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "组件重构案例-—-案例224"
+    "slug": "组件重构案例-—-案例224",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-225",
@@ -4497,7 +4721,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现小型学习平台实战掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "小型学习平台实战-—-案例225"
+    "slug": "小型学习平台实战-—-案例225",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-226",
@@ -4517,7 +4742,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现计数器组件掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "计数器组件-—-案例226"
+    "slug": "计数器组件-—-案例226",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-227",
@@ -4537,7 +4763,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Todo List掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "todo-list-—-案例227"
+    "slug": "todo-list-—-案例227",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-228",
@@ -4557,7 +4784,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现商品卡片掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "商品卡片-—-案例228"
+    "slug": "商品卡片-—-案例228",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-229",
@@ -4577,7 +4805,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现搜索框掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "搜索框-—-案例229"
+    "slug": "搜索框-—-案例229",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-230",
@@ -4597,7 +4826,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现标签筛选掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "标签筛选-—-案例230"
+    "slug": "标签筛选-—-案例230",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-231",
@@ -4617,7 +4847,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现分页列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "分页列表-—-案例231"
+    "slug": "分页列表-—-案例231",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-232",
@@ -4637,7 +4868,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Modal弹窗掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "modal弹窗-—-案例232"
+    "slug": "modal弹窗-—-案例232",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-233",
@@ -4657,7 +4889,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现表单校验掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "表单校验-—-案例233"
+    "slug": "表单校验-—-案例233",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-234",
@@ -4677,7 +4910,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现登录页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "登录页-—-案例234"
+    "slug": "登录页-—-案例234",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-235",
@@ -4697,7 +4931,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现注册页掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "注册页-—-案例235"
+    "slug": "注册页-—-案例235",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-236",
@@ -4717,7 +4952,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程列表掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程列表-—-案例236"
+    "slug": "课程列表-—-案例236",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-237",
@@ -4737,7 +4973,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现课程详情掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "课程详情-—-案例237"
+    "slug": "课程详情-—-案例237",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-238",
@@ -4757,7 +4994,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现收藏功能掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "收藏功能-—-案例238"
+    "slug": "收藏功能-—-案例238",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-239",
@@ -4777,7 +5015,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现localStorage进度保存掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "localstorage进度保存-—-案例239"
+    "slug": "localstorage进度保存-—-案例239",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-240",
@@ -4797,7 +5036,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现React Router多页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "react-router多页面-—-案例240"
+    "slug": "react-router多页面-—-案例240",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-241",
@@ -4817,7 +5057,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现静态JSON数据加载掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "静态json数据加载-—-案例241"
+    "slug": "静态json数据加载-—-案例241",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-242",
@@ -4837,7 +5078,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现Zustand收藏夹掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "zustand收藏夹-—-案例242"
+    "slug": "zustand收藏夹-—-案例242",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-243",
@@ -4857,7 +5099,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现错题本页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "错题本页面-—-案例243"
+    "slug": "错题本页面-—-案例243",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-244",
@@ -4877,7 +5120,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现个人作品集掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "个人作品集-—-案例244"
+    "slug": "个人作品集-—-案例244",
+    "editorialStatus": "draft"
   },
   {
     "id": "react-case-245",
@@ -4897,7 +5141,8 @@
     "backgroundMarkdown": "# 案例背景\n\n通过实现仪表盘页面掌握React核心技能",
     "tasksMarkdown": "# 实战任务\n\n1. **需求分析**: 分析功能需求\n2. **组件结构**: 拆分为组件\n3. **实现逻辑**: 使用Hooks实现功能\n4. **样式交互**: 完善UI\n5. **优化测试**: 测试优化",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "仪表盘页面-—-案例245"
+    "slug": "仪表盘页面-—-案例245",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-246",
@@ -4917,7 +5162,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例246"
+    "slug": "案例246",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-247",
@@ -4937,7 +5183,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例247"
+    "slug": "案例247",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-248",
@@ -4957,7 +5204,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例248"
+    "slug": "案例248",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-249",
@@ -4977,7 +5225,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例249"
+    "slug": "案例249",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-250",
@@ -4997,7 +5246,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例250"
+    "slug": "案例250",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-251",
@@ -5017,7 +5267,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例251"
+    "slug": "案例251",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-252",
@@ -5037,7 +5288,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例252"
+    "slug": "案例252",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-253",
@@ -5057,7 +5309,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例253"
+    "slug": "案例253",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-254",
@@ -5077,7 +5330,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例254"
+    "slug": "案例254",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-255",
@@ -5097,7 +5351,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例255"
+    "slug": "案例255",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-256",
@@ -5117,7 +5372,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例256"
+    "slug": "案例256",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-257",
@@ -5137,7 +5393,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例257"
+    "slug": "案例257",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-258",
@@ -5157,7 +5414,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例258"
+    "slug": "案例258",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-259",
@@ -5177,7 +5435,8 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例259"
+    "slug": "案例259",
+    "editorialStatus": "draft"
   },
   {
     "id": "re-case-260",
@@ -5197,6 +5456,20 @@
     "backgroundMarkdown": "# 案例背景\n\n案例",
     "tasksMarkdown": "# 实战任务\n\n1. **需求**: 分析",
     "referenceMarkdown": "# 参考方案\n\n请参考具体实现步骤完成任务。",
-    "slug": "案例260"
+    "slug": "案例260",
+    "editorialStatus": "draft"
+  },
+  {
+    "id": "case-react-basic-workshop",
+    "slug": "workshop-react-basic",
+    "title": "给购物车行稳定的 key",
+    "summary": "比较使用数组下标与商品 ID 作为 key 后，备注应如何归属。",
+    "difficulty": "medium",
+    "tags": [],
+    "backgroundMarkdown": "购物车原有商品 A、B。用户在 B 行输入备注，再把新商品 C 插入列表首位。",
+    "tasksMarkdown": "比较使用数组下标与商品 ID 作为 key 后，备注应如何归属。",
+    "referenceMarkdown": "索引会随插入而变，可能将行组件的本地状态复用于错误商品。用同级唯一的商品 ID 作 key，插入 C 后 B 的备注应留在 B 行。用同一条交互测试两种实现。",
+    "knowledgePoints": [],
+    "estimatedMinutes": 15
   }
 ]

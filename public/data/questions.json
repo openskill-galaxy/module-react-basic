@@ -5,14 +5,31 @@
     "type": "single",
     "stem": "JSX 中在标签内嵌入 JavaScript 表达式（如变量、函数调用）应使用什么语法？",
     "options": [
-      { "key": "A", "text": "单层花括号，如 <h1>{user.name}</h1>" },
-      { "key": "B", "text": "双花括号，如 <h1>{{user.name}}</h1>" },
-      { "key": "C", "text": "百分号标记，如 <h1><%= user.name %></h1>" },
-      { "key": "D", "text": "v-bind 指令，如 <h1 v-bind=\"user.name\"></h1>" }
+      {
+        "key": "A",
+        "text": "单层花括号，如 <h1>{user.name}</h1>"
+      },
+      {
+        "key": "B",
+        "text": "双花括号，如 <h1>{{user.name}}</h1>"
+      },
+      {
+        "key": "C",
+        "text": "百分号标记，如 <h1><%= user.name %></h1>"
+      },
+      {
+        "key": "D",
+        "text": "v-bind 指令，如 <h1 v-bind=\"user.name\"></h1>"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "JSX 使用单层花括号 {} 嵌入任意 JavaScript 表达式，可放变量、三元表达式、函数调用等。双花括号是 Vue 模板插值语法（JSX 中 style={{...}} 的外层是表达式括号、内层是对象字面量，并非双花括号插值）；<%= %> 是 EJS/JSP 模板语法；v-bind 属于 Vue 指令体系。",
-    "tags": ["JSX", "基础语法"],
+    "tags": [
+      "JSX",
+      "基础语法"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-1",
     "knowledge_points": [],
@@ -24,17 +41,36 @@
     "type": "single",
     "stem": "函数组件中声明并更新一个本地状态，应使用哪个 Hook？",
     "options": [
-      { "key": "A", "text": "useState" },
-      { "key": "B", "text": "useEffect" },
-      { "key": "C", "text": "useRef" },
-      { "key": "D", "text": "useContext" }
+      {
+        "key": "A",
+        "text": "useState"
+      },
+      {
+        "key": "B",
+        "text": "useEffect"
+      },
+      {
+        "key": "C",
+        "text": "useRef"
+      },
+      {
+        "key": "D",
+        "text": "useContext"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "useState 返回 [state, setState] 元组，调用 setState 会触发组件重新渲染。useEffect 用于处理副作用；useRef 保存可变引用但修改不触发渲染；useContext 用于读取上下文。四者职责各不相同，只有 useState 是本地状态声明的直接答案。",
-    "tags": ["Hooks", "useState"],
+    "tags": [
+      "Hooks",
+      "useState"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0026"
+    ],
     "estimated_time": 2
   },
   {
@@ -43,17 +79,36 @@
     "type": "single",
     "stem": "React 中父组件向子组件传递数据的标准方式是？",
     "options": [
-      { "key": "A", "text": "通过 props，如 <Child title=\"hello\" />，子组件从参数中读取" },
-      { "key": "B", "text": "子组件直接修改父组件的 state" },
-      { "key": "C", "text": "把数据挂到 window 全局对象上共享" },
-      { "key": "D", "text": "通过 DOM 的 dataset 属性手动读取" }
+      {
+        "key": "A",
+        "text": "通过 props，如 <Child title=\"hello\" />，子组件从参数中读取"
+      },
+      {
+        "key": "B",
+        "text": "子组件直接修改父组件的 state"
+      },
+      {
+        "key": "C",
+        "text": "把数据挂到 window 全局对象上共享"
+      },
+      {
+        "key": "D",
+        "text": "通过 DOM 的 dataset 属性手动读取"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "React 遵循单向数据流：父组件通过 props 向下传递数据，子组件以只读方式使用；子组件需要\"上报\"变化时通过父组件传下来的回调函数完成。B 违反 props 只读与状态提升原则；C、D 绕开了 React 数据流，会导致视图与数据不同步。",
-    "tags": ["props", "数据流"],
+    "tags": [
+      "props",
+      "数据流"
+    ],
     "difficulty": "easy",
-    "chapter": "mod-react-basic-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-react-basic-c-1",
+    "knowledge_points": [
+      "react-kp-0018"
+    ],
     "estimated_time": 2
   },
   {
@@ -62,17 +117,37 @@
     "type": "single",
     "stem": "使用 map 渲染列表时，React 要求为每个列表项提供 key 属性，其主要目的是？",
     "options": [
-      { "key": "A", "text": "帮助协调算法（Reconciliation）识别元素的增删移动，实现高效且正确的复用" },
-      { "key": "B", "text": "为列表项提供 CSS 样式作用域" },
-      { "key": "C", "text": "作为组件间通信的唯一信道标识" },
-      { "key": "D", "text": "仅用于消除控制台警告，对行为没有实际影响" }
+      {
+        "key": "A",
+        "text": "帮助协调算法（Reconciliation）识别元素的增删移动，实现高效且正确的复用"
+      },
+      {
+        "key": "B",
+        "text": "为列表项提供 CSS 样式作用域"
+      },
+      {
+        "key": "C",
+        "text": "作为组件间通信的唯一信道标识"
+      },
+      {
+        "key": "D",
+        "text": "仅用于消除控制台警告，对行为没有实际影响"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "key 是 diff 算法匹配新旧元素的身份标识：稳定唯一的 key 让 React 准确判断哪些项是新增、删除或移动，避免错误复用带来的状态错乱（如输入框内容串位）。用数组下标做 key 在排序/删除场景就会触发这类 bug，因此 D 说\"没有实际影响\"是错误的；B、C 均非 key 的用途。",
-    "tags": ["key", "列表渲染", "diff"],
+    "tags": [
+      "key",
+      "列表渲染",
+      "diff"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-react-basic-c-2",
+    "knowledge_points": [
+      "react-kp-0046"
+    ],
     "estimated_time": 3
   },
   {
@@ -81,17 +156,36 @@
     "type": "single",
     "stem": "下列关于 useEffect 依赖数组的说法，正确的是？",
     "options": [
-      { "key": "A", "text": "传入空数组 [] 时，副作用只在组件挂载后执行一次（清理函数在卸载时执行）" },
-      { "key": "B", "text": "省略依赖数组与传入空数组的行为完全相同" },
-      { "key": "C", "text": "依赖数组中的值变化时，React 会跳过该次渲染" },
-      { "key": "D", "text": "依赖数组只能填入基本类型，不能放对象或函数" }
+      {
+        "key": "A",
+        "text": "传入空数组 [] 时，副作用只在组件挂载后执行一次（清理函数在卸载时执行）"
+      },
+      {
+        "key": "B",
+        "text": "省略依赖数组与传入空数组的行为完全相同"
+      },
+      {
+        "key": "C",
+        "text": "依赖数组中的值变化时，React 会跳过该次渲染"
+      },
+      {
+        "key": "D",
+        "text": "依赖数组只能填入基本类型，不能放对象或函数"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "空数组表示副作用不依赖任何值，仅在挂载后运行一次并在卸载时清理。省略依赖数组则每次渲染后都执行，与空数组完全不同，B 错误；依赖变化会重新执行 effect 而不是跳过渲染，C 错误；依赖数组可以放对象和函数（按 Object.is 比较引用），D 错误——这正是需要 useMemo/useCallback 稳定引用的原因。",
-    "tags": ["Hooks", "useEffect"],
+    "tags": [
+      "Hooks",
+      "useEffect"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0050"
+    ],
     "estimated_time": 3
   },
   {
@@ -100,17 +194,36 @@
     "type": "single",
     "stem": "React 引入虚拟 DOM（Virtual DOM）的主要目的是？",
     "options": [
-      { "key": "A", "text": "以 JS 对象描述界面，通过 diff 计算最小变更集再批量更新真实 DOM，兼顾声明式编程与性能" },
-      { "key": "B", "text": "让任何写法的更新都绝对快于手工优化的原生 DOM 操作" },
-      { "key": "C", "text": "彻底摆脱浏览器，直接在 GPU 上渲染页面" },
-      { "key": "D", "text": "把 HTML 编译成 WebAssembly 执行" }
+      {
+        "key": "A",
+        "text": "以 JS 对象描述界面，通过 diff 计算最小变更集再批量更新真实 DOM，兼顾声明式编程与性能"
+      },
+      {
+        "key": "B",
+        "text": "让任何写法的更新都绝对快于手工优化的原生 DOM 操作"
+      },
+      {
+        "key": "C",
+        "text": "彻底摆脱浏览器，直接在 GPU 上渲染页面"
+      },
+      {
+        "key": "D",
+        "text": "把 HTML 编译成 WebAssembly 执行"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "虚拟 DOM 让开发者以声明式描述 UI，React 在内存中对比新旧树、计算出最小 DOM 操作再提交，避免了大量直接 DOM 读写引起的重排。B 是常见误解：极致的手工 DOM 操作可以更快，虚拟 DOM 的价值在于以可接受的开销换取声明式的开发模型；C、D 均属虚构。",
-    "tags": ["虚拟DOM", "渲染原理"],
+    "tags": [
+      "虚拟DOM",
+      "渲染原理"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0003"
+    ],
     "estimated_time": 3
   },
   {
@@ -119,17 +232,37 @@
     "type": "single",
     "stem": "以下代码点击按钮一次后，count 的最终值是多少？\n\nconst [count, setCount] = useState(0);\nconst handleClick = () => {\n  setCount(count + 1);\n  setCount(count + 1);\n};",
     "options": [
-      { "key": "A", "text": "1，因为两次调用读取的都是同一次渲染中的 count 快照 0" },
-      { "key": "B", "text": "2，两次 setCount 会依次累加" },
-      { "key": "C", "text": "0，setCount 在事件处理器中无效" },
-      { "key": "D", "text": "取决于浏览器，结果不确定" }
+      {
+        "key": "A",
+        "text": "1，因为两次调用读取的都是同一次渲染中的 count 快照 0"
+      },
+      {
+        "key": "B",
+        "text": "2，两次 setCount 会依次累加"
+      },
+      {
+        "key": "C",
+        "text": "0，setCount 在事件处理器中无效"
+      },
+      {
+        "key": "D",
+        "text": "取决于浏览器，结果不确定"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "同一次渲染中 count 是固定快照 0，两次 setCount(count + 1) 等价于两次 setCount(1)，批处理后结果为 1。若想连续累加应使用函数式更新 setCount(c => c + 1)，两次即可得到 2。C、D 说法错误，React 状态更新行为是确定的。",
-    "tags": ["useState", "状态快照", "批处理"],
+    "tags": [
+      "useState",
+      "状态快照",
+      "批处理"
+    ],
     "difficulty": "hard",
     "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0026"
+    ],
     "estimated_time": 4
   },
   {
@@ -138,17 +271,36 @@
     "type": "single",
     "stem": "React 中的\"受控组件\"（Controlled Component）指的是？",
     "options": [
-      { "key": "A", "text": "表单元素的值由 React state 驱动，通过 onChange 将用户输入同步回 state" },
-      { "key": "B", "text": "被父组件包裹的任何子组件" },
-      { "key": "C", "text": "使用 ref 直接从 DOM 读取值的表单组件" },
-      { "key": "D", "text": "被 React.memo 包裹后不再重新渲染的组件" }
+      {
+        "key": "A",
+        "text": "表单元素的值由 React state 驱动，通过 onChange 将用户输入同步回 state"
+      },
+      {
+        "key": "B",
+        "text": "被父组件包裹的任何子组件"
+      },
+      {
+        "key": "C",
+        "text": "使用 ref 直接从 DOM 读取值的表单组件"
+      },
+      {
+        "key": "D",
+        "text": "被 React.memo 包裹后不再重新渲染的组件"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "受控组件把 value 绑定到 state、onChange 中调用 setState，使 React state 成为表单数据的唯一数据源，便于校验、联动与重置。C 描述的是非受控组件（uncontrolled，用 ref/defaultValue）；B、D 与受控概念无关。",
-    "tags": ["表单", "受控组件"],
+    "tags": [
+      "表单",
+      "受控组件"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0036"
+    ],
     "estimated_time": 3
   },
   {
@@ -157,17 +309,36 @@
     "type": "single",
     "stem": "多个层级较深的组件需要共享\"当前登录用户\"信息，避免逐层传递 props 的官方方案是？",
     "options": [
-      { "key": "A", "text": "使用 createContext 创建上下文，上层 Provider 提供值，深层组件用 useContext 读取" },
-      { "key": "B", "text": "把用户信息存入组件的 key 属性向下传递" },
-      { "key": "C", "text": "用全局变量保存，各组件直接 import 读取即可自动更新" },
-      { "key": "D", "text": "每个组件各自发请求重新获取用户信息" }
+      {
+        "key": "A",
+        "text": "使用 createContext 创建上下文，上层 Provider 提供值，深层组件用 useContext 读取"
+      },
+      {
+        "key": "B",
+        "text": "把用户信息存入组件的 key 属性向下传递"
+      },
+      {
+        "key": "C",
+        "text": "用全局变量保存，各组件直接 import 读取即可自动更新"
+      },
+      {
+        "key": "D",
+        "text": "每个组件各自发请求重新获取用户信息"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "Context 就是为解决 prop drilling 设计的：Provider 的 value 变化时，所有消费该 Context 的后代组件自动重新渲染。key 是协调算法的身份标识，不用于传数据；普通全局变量变化不会触发 React 渲染；D 造成重复请求且数据可能不一致。",
-    "tags": ["Context", "状态共享"],
+    "tags": [
+      "Context",
+      "状态共享"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-react-basic-c-3",
-    "knowledge_points": [],
+    "chapter": "mod-react-basic-c-2",
+    "knowledge_points": [
+      "react-kp-0023"
+    ],
     "estimated_time": 3
   },
   {
@@ -176,17 +347,36 @@
     "type": "single",
     "stem": "在 React 中更新数组类型的 state，推荐的做法是？",
     "options": [
-      { "key": "A", "text": "创建新数组再 set，如 setList([...list, newItem])" },
-      { "key": "B", "text": "直接 list.push(newItem)，React 会自动检测到变化" },
-      { "key": "C", "text": "修改后调用 list.refresh() 通知框架" },
-      { "key": "D", "text": "用 delete 操作符删除元素后调用 forceUpdate 即可" }
+      {
+        "key": "A",
+        "text": "创建新数组再 set，如 setList([...list, newItem])"
+      },
+      {
+        "key": "B",
+        "text": "直接 list.push(newItem)，React 会自动检测到变化"
+      },
+      {
+        "key": "C",
+        "text": "修改后调用 list.refresh() 通知框架"
+      },
+      {
+        "key": "D",
+        "text": "用 delete 操作符删除元素后调用 forceUpdate 即可"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "React 通过 Object.is 比较新旧 state 引用来决定是否重新渲染：直接 push 修改原数组，引用不变，组件不会更新（还会破坏 memo 等浅比较优化）。正确做法是用扩展运算符、map、filter 等生成新数组。C 的 API 不存在；D 是绕过数据流的反模式。",
-    "tags": ["不可变更新", "state"],
+    "tags": [
+      "不可变更新",
+      "state"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0029"
+    ],
     "estimated_time": 3
   },
   {
@@ -195,17 +385,36 @@
     "type": "single",
     "stem": "React Router（v6）中，定义\"访问 /users/:id 渲染 UserDetail 组件\"的正确写法是？",
     "options": [
-      { "key": "A", "text": "<Route path=\"/users/:id\" element={<UserDetail />} />，组件内用 useParams() 取 id" },
-      { "key": "B", "text": "<Route url=\"/users/{id}\" component=\"UserDetail\" />" },
-      { "key": "C", "text": "Router.register('/users/:id', UserDetail)" },
-      { "key": "D", "text": "在 UserDetail 中手动解析 window.location 是唯一方式" }
+      {
+        "key": "A",
+        "text": "<Route path=\"/users/:id\" element={<UserDetail />} />，组件内用 useParams() 取 id"
+      },
+      {
+        "key": "B",
+        "text": "<Route url=\"/users/{id}\" component=\"UserDetail\" />"
+      },
+      {
+        "key": "C",
+        "text": "Router.register('/users/:id', UserDetail)"
+      },
+      {
+        "key": "D",
+        "text": "在 UserDetail 中手动解析 window.location 是唯一方式"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "React Router v6 使用 element 属性传入 JSX 元素，动态段以 :id 声明，组件内通过 useParams() 获取路径参数。B 的 url/component 字符串写法不是 v6 API；C 的注册式 API 不存在；D 错误，手动解析 location 会失去路由库的匹配与导航能力。",
-    "tags": ["React Router", "路由"],
+    "tags": [
+      "React Router",
+      "路由"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0066"
+    ],
     "estimated_time": 3
   },
   {
@@ -214,17 +423,36 @@
     "type": "single",
     "stem": "组件挂载后从后端 API 拉取一次数据并渲染，规范的实现方式是？",
     "options": [
-      { "key": "A", "text": "在 useEffect(() => { fetchData(); }, []) 中发起请求，结果存入 state" },
-      { "key": "B", "text": "在组件函数体顶层直接 await fetch(...)" },
-      { "key": "C", "text": "在 JSX 里内联调用 fetch 并把 Promise 直接渲染出来" },
-      { "key": "D", "text": "在 useState 的初始值参数里同步发起请求并等待返回" }
+      {
+        "key": "A",
+        "text": "在 useEffect(() => { fetchData(); }, []) 中发起请求，结果存入 state"
+      },
+      {
+        "key": "B",
+        "text": "在组件函数体顶层直接 await fetch(...)"
+      },
+      {
+        "key": "C",
+        "text": "在 JSX 里内联调用 fetch 并把 Promise 直接渲染出来"
+      },
+      {
+        "key": "D",
+        "text": "在 useState 的初始值参数里同步发起请求并等待返回"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "数据获取属于副作用，应在 useEffect 中执行，空依赖数组保证只在挂载后请求一次，拿到数据后 setState 触发渲染。函数组件体必须是纯的且不能是 async 函数直接 await；JSX 不能渲染 Promise；useState 初始值应是同步计算，阻塞式请求会卡住渲染。",
-    "tags": ["数据获取", "useEffect"],
+    "tags": [
+      "数据获取",
+      "useEffect"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0050"
+    ],
     "estimated_time": 3
   },
   {
@@ -233,17 +461,36 @@
     "type": "single",
     "stem": "React.memo 的作用是什么？",
     "options": [
-      { "key": "A", "text": "对组件做记忆化：props 浅比较未变化时跳过该组件的重新渲染" },
-      { "key": "B", "text": "把组件的计算结果缓存到 localStorage 持久化" },
-      { "key": "C", "text": "阻止组件内部 state 发生任何变化" },
-      { "key": "D", "text": "让组件脱离 React 树独立更新" }
+      {
+        "key": "A",
+        "text": "对组件做记忆化：props 浅比较未变化时跳过该组件的重新渲染"
+      },
+      {
+        "key": "B",
+        "text": "把组件的计算结果缓存到 localStorage 持久化"
+      },
+      {
+        "key": "C",
+        "text": "阻止组件内部 state 发生任何变化"
+      },
+      {
+        "key": "D",
+        "text": "让组件脱离 React 树独立更新"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "React.memo 包裹的组件在父组件重渲染时会先对新旧 props 做浅比较，相等则复用上次渲染结果，常与 useCallback/useMemo 配合稳定引用型 props。它不涉及持久化存储；组件自身 state 变化仍会正常触发渲染，C 错误；D 描述不成立。",
-    "tags": ["React.memo", "性能优化"],
+    "tags": [
+      "React.memo",
+      "性能优化"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "chapter": "mod-react-basic-c-3",
+    "knowledge_points": [
+      "react-kp-0147"
+    ],
     "estimated_time": 3
   },
   {
@@ -252,14 +499,31 @@
     "type": "single",
     "stem": "下列哪种写法违反了 Hooks 的使用规则？",
     "options": [
-      { "key": "A", "text": "if (visible) { const [text, setText] = useState(''); }" },
-      { "key": "B", "text": "在函数组件顶层调用 const [count, setCount] = useState(0)" },
-      { "key": "C", "text": "在自定义 Hook（如 useForm）内部调用 useState" },
-      { "key": "D", "text": "在同一组件顶层依次调用多个 useState 与 useEffect" }
+      {
+        "key": "A",
+        "text": "if (visible) { const [text, setText] = useState(''); }"
+      },
+      {
+        "key": "B",
+        "text": "在函数组件顶层调用 const [count, setCount] = useState(0)"
+      },
+      {
+        "key": "C",
+        "text": "在自定义 Hook（如 useForm）内部调用 useState"
+      },
+      {
+        "key": "D",
+        "text": "在同一组件顶层依次调用多个 useState 与 useEffect"
+      }
     ],
-    "answer": ["A"],
+    "answer": [
+      "A"
+    ],
     "explanation": "Hooks 依赖调用顺序与 Fiber 上的链表逐一对应，因此只能在组件或自定义 Hook 的顶层调用，不能放在条件、循环或嵌套函数中——条件调用会导致渲染间顺序错位、状态串位。B、C、D 都是完全合法的用法。",
-    "tags": ["Hooks", "使用规则"],
+    "tags": [
+      "Hooks",
+      "使用规则"
+    ],
     "difficulty": "hard",
     "chapter": "mod-react-basic-c-2",
     "knowledge_points": [],
@@ -271,14 +535,32 @@
     "type": "multiple",
     "stem": "下列哪些是 React 官方内置的 Hook？（多选）",
     "options": [
-      { "key": "A", "text": "useState" },
-      { "key": "B", "text": "useEffect" },
-      { "key": "C", "text": "useMemo" },
-      { "key": "D", "text": "useAxios" }
+      {
+        "key": "A",
+        "text": "useState"
+      },
+      {
+        "key": "B",
+        "text": "useEffect"
+      },
+      {
+        "key": "C",
+        "text": "useMemo"
+      },
+      {
+        "key": "D",
+        "text": "useAxios"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "useState（状态）、useEffect（副作用）、useMemo（记忆化计算值）都是 React 内置 Hook。useAxios 不是官方 API，只是社区中某些请求库提供的自定义 Hook 命名习惯（以 use 开头的自定义 Hook）。",
-    "tags": ["Hooks"],
+    "tags": [
+      "Hooks"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-3",
     "knowledge_points": [],
@@ -290,17 +572,39 @@
     "type": "multiple",
     "stem": "关于 props 与 state 的区别，下列说法正确的有？（多选）",
     "options": [
-      { "key": "A", "text": "props 由父组件传入，对子组件是只读的" },
-      { "key": "B", "text": "state 由组件自身管理，通过 setState/更新函数修改并触发重新渲染" },
-      { "key": "C", "text": "子组件可以直接给收到的 props 重新赋值来通知父组件" },
-      { "key": "D", "text": "props 变化（引用不同）会使子组件重新渲染" }
+      {
+        "key": "A",
+        "text": "props 由父组件传入，对子组件是只读的"
+      },
+      {
+        "key": "B",
+        "text": "state 由组件自身管理，通过 setState/更新函数修改并触发重新渲染"
+      },
+      {
+        "key": "C",
+        "text": "子组件可以直接给收到的 props 重新赋值来通知父组件"
+      },
+      {
+        "key": "D",
+        "text": "props 变化（引用不同）会使子组件重新渲染"
+      }
     ],
-    "answer": ["A", "B", "D"],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
     "explanation": "React 的单向数据流要求 props 只读（A 正确），子组件想改变数据应调用父组件传入的回调，而不是改写 props（C 错误）；state 是组件私有可变数据（B 正确）；父组件重渲染传入新的 props 时子组件默认也会重新渲染（D 正确）。",
-    "tags": ["props", "state", "数据流"],
+    "tags": [
+      "props",
+      "state",
+      "数据流"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0018"
+    ],
     "estimated_time": 3
   },
   {
@@ -309,16 +613,35 @@
     "type": "multiple",
     "stem": "下列哪些手段可以减少 React 应用中不必要的重新渲染？（多选）",
     "options": [
-      { "key": "A", "text": "用 React.memo 包裹纯展示型子组件" },
-      { "key": "B", "text": "用 useCallback/useMemo 稳定传给子组件的函数和对象引用" },
-      { "key": "C", "text": "把频繁变化的状态下沉到真正使用它的小组件中" },
-      { "key": "D", "text": "把所有状态都提升到根组件统一管理" }
+      {
+        "key": "A",
+        "text": "用 React.memo 包裹纯展示型子组件"
+      },
+      {
+        "key": "B",
+        "text": "用 useCallback/useMemo 稳定传给子组件的函数和对象引用"
+      },
+      {
+        "key": "C",
+        "text": "把频繁变化的状态下沉到真正使用它的小组件中"
+      },
+      {
+        "key": "D",
+        "text": "把所有状态都提升到根组件统一管理"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "memo 配合稳定引用能让浅比较生效跳过子树渲染；状态下沉（state colocation）缩小了更新波及范围。D 相反：状态全部放在根组件会让任何一次更新都从根开始重渲染整棵树，是典型的性能反模式——状态应放在需要它的最低公共层级。",
-    "tags": ["性能优化", "渲染"],
+    "tags": [
+      "性能优化",
+      "渲染"
+    ],
     "difficulty": "medium",
-    "chapter": "mod-react-basic-c-2",
+    "chapter": "mod-react-basic-c-3",
     "knowledge_points": [],
     "estimated_time": 4
   },
@@ -328,17 +651,38 @@
     "type": "multiple",
     "stem": "关于 useEffect 的清理函数（cleanup），下列说法正确的有？（多选）",
     "options": [
-      { "key": "A", "text": "在 effect 回调中 return 一个函数即注册清理函数" },
-      { "key": "B", "text": "组件卸载时会执行清理函数" },
-      { "key": "C", "text": "依赖变化导致 effect 重新执行前，会先执行上一次的清理函数" },
-      { "key": "D", "text": "清理函数只会在页面关闭时执行一次" }
+      {
+        "key": "A",
+        "text": "在 effect 回调中 return 一个函数即注册清理函数"
+      },
+      {
+        "key": "B",
+        "text": "组件卸载时会执行清理函数"
+      },
+      {
+        "key": "C",
+        "text": "依赖变化导致 effect 重新执行前，会先执行上一次的清理函数"
+      },
+      {
+        "key": "D",
+        "text": "清理函数只会在页面关闭时执行一次"
+      }
     ],
-    "answer": ["A", "B", "C"],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
     "explanation": "清理函数用于解除订阅、清除定时器、中止请求等：它在组件卸载时执行，也在依赖变化触发下一次 effect 之前执行，保证副作用不叠加（A、B、C 正确）。D 错误：清理时机与页面关闭无关，且可能执行多次。",
-    "tags": ["useEffect", "副作用清理"],
+    "tags": [
+      "useEffect",
+      "副作用清理"
+    ],
     "difficulty": "hard",
     "chapter": "mod-react-basic-c-3",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0050"
+    ],
     "estimated_time": 4
   },
   {
@@ -347,12 +691,19 @@
     "type": "judge",
     "stem": "React 函数组件的名称必须以大写字母开头，否则 JSX 会把它当作原生 HTML 标签处理。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。JSX 编译时按首字母大小写区分：小写标签（如 <div>、<myapp>）被视为内置/原生元素以字符串形式创建，大写开头（如 <MyApp />）才会作为组件变量引用。自定义组件用小写命名会导致组件不渲染并产生未知标签警告。",
-    "tags": ["JSX", "组件命名"],
+    "tags": [
+      "JSX",
+      "组件命名"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-1",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0014"
+    ],
     "estimated_time": 2
   },
   {
@@ -361,9 +712,14 @@
     "type": "judge",
     "stem": "调用 setState（更新函数）后，可以在下一行代码立即读取到更新后的最新 state 值。",
     "options": [],
-    "answer": ["F"],
+    "answer": [
+      "F"
+    ],
     "explanation": "错误。state 更新是异步调度的：本次渲染闭包中的 state 是快照，setState 只是请求一次重新渲染，新值要到下一次渲染的函数执行时才可见。需要基于最新值连续计算时应使用函数式更新 setCount(c => c + 1)，需要在更新后执行逻辑可借助 useEffect 监听该 state。",
-    "tags": ["state", "渲染机制"],
+    "tags": [
+      "state",
+      "渲染机制"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-2",
     "knowledge_points": [],
@@ -375,9 +731,14 @@
     "type": "judge",
     "stem": "React 18 的 createRoot 模式下，事件处理器、setTimeout、Promise 回调中的多次状态更新都会被自动批处理为一次重新渲染。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。React 18 引入自动批处理（Automatic Batching）：不再局限于合成事件内，setTimeout、Promise.then、原生事件回调中的连续多次更新也会合并成一次渲染，减少无谓的中间渲染。若确需同步刷新可用 flushSync 强制立即提交。",
-    "tags": ["React 18", "批处理"],
+    "tags": [
+      "React 18",
+      "批处理"
+    ],
     "difficulty": "medium",
     "chapter": "mod-react-basic-c-3",
     "knowledge_points": [],
@@ -389,9 +750,14 @@
     "type": "judge",
     "stem": "在 JSX 中给元素绑定 CSS 类名应使用 className 属性，而不是 class。",
     "options": [],
-    "answer": ["T"],
+    "answer": [
+      "T"
+    ],
     "explanation": "正确。JSX 属性遵循 DOM 属性的驼峰命名，且 class 是 JavaScript 保留字，因此用 className（同理 label 的 for 写作 htmlFor、事件写作 onClick）。写 class 在旧版本会告警并可能不生效，规范写法始终是 className。",
-    "tags": ["JSX", "样式"],
+    "tags": [
+      "JSX",
+      "样式"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-1",
     "knowledge_points": [],
@@ -403,12 +769,19 @@
     "type": "short",
     "stem": "获取真实 DOM 节点引用（如让输入框聚焦）应使用哪个 Hook？（写出 Hook 名称）",
     "options": [],
-    "answer": ["useRef|useRef()"],
+    "answer": [
+      "useRef|useRef()"
+    ],
     "explanation": "useRef 创建一个在整个组件生命周期内保持同一引用的对象，把它传给元素的 ref 属性后，可通过 ref.current 访问真实 DOM 节点（如 inputRef.current.focus()）。它也常用来保存定时器 id 等不需要触发渲染的可变值。",
-    "tags": ["useRef", "DOM"],
+    "tags": [
+      "useRef",
+      "DOM"
+    ],
     "difficulty": "easy",
     "chapter": "mod-react-basic-c-2",
-    "knowledge_points": [],
+    "knowledge_points": [
+      "react-kp-0042"
+    ],
     "estimated_time": 2
   },
   {
@@ -417,11 +790,16 @@
     "type": "short",
     "stem": "React 内部将新旧虚拟 DOM 树进行对比、找出最小更新的过程被称为什么？（中文或英文术语均可）",
     "options": [],
-    "answer": ["协调|Reconciliation|reconciliation|diff|调和"],
+    "answer": [
+      "协调|Reconciliation|reconciliation|diff|调和"
+    ],
     "explanation": "这一过程称为协调（Reconciliation），基于同层比较、类型不同直接替换、以 key 匹配列表项这三条启发式规则把树对比复杂度降到 O(n)。React 16 之后由 Fiber 架构实现，支持把协调工作切片、可中断，以保证高优先级更新（如用户输入）的响应性。",
-    "tags": ["Reconciliation", "渲染原理"],
+    "tags": [
+      "Reconciliation",
+      "渲染原理"
+    ],
     "difficulty": "hard",
-    "chapter": "mod-react-basic-c-3",
+    "chapter": "mod-react-basic-c-2",
     "knowledge_points": [],
     "estimated_time": 3
   }

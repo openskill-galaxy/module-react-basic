@@ -1,6 +1,7 @@
 {
-  "short_name": "OpenSkill Module",
-  "name": "OpenSkill Galaxy — 学习自测模块",
+  "short_name": "React 入门与项目实",
+  "name": "OpenSkill Galaxy — React 入门与项目实战",
+  "description": "面向已经学过 HTML、CSS、JavaScript 基础的学习者，系统学习 React、组件化、JSX、props、state、事件、条件渲染、列表渲染、表单、Hooks、React Router、状态管理、组件拆分、静态数据加载、Vite 构建、GitHub Pages 部署",
   "icons": [
     {
       "src": "favicon.svg",
@@ -8,9 +9,10 @@
       "sizes": "any"
     }
   ],
-  "start_url": ".",
-  "background_color": "#fbfbfd",
-  "theme_color": "#4f46e5",
+  "start_url": "/module-react-basic/",
+  "scope": "/module-react-basic/",
+  "background_color": "#f4f5fa",
+  "theme_color": "#3039c9",
   "display": "standalone",
   "orientation": "portrait"
 }

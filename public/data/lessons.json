@@ -3,66 +3,104 @@
     "id": "mod-react-basic-l-1",
     "courseId": "mod-react-basic-c-1",
     "order": 1,
-    "title": "React 入门与项目实战 环境依赖搭建与运行机制",
+    "title": "JSX 与组件属性",
     "slug": "lesson-1-1",
-    "summary": "了解平台运行依赖、环境参数配置以及本地运行引导流程。",
-    "contentMarkdown": "# React 入门与项目实战 环境依赖搭建与运行机制\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 环境依赖搭建与运行机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括JSX、基础语法、props、数据流。",
+    "contentMarkdown": "## 例题1 · 基础语法\n\nJSX 中在标签内嵌入 JavaScript 表达式（如变量、函数调用）应使用什么语法？\n\n- A. 单层花括号，如 <h1>{user.name}</h1>\n- B. 双花括号，如 <h1>{{user.name}}</h1>\n- C. 百分号标记，如 <h1><%= user.name %></h1>\n- D. v-bind 指令，如 <h1 v-bind=\"user.name\"></h1>\n\n**参考答案**　A\n\nJSX 使用单层花括号 {} 嵌入任意 JavaScript 表达式，可放变量、三元表达式、函数调用等。双花括号是 Vue 模板插值语法（JSX 中 style={{...}} 的外层是表达式括号、内层是对象字面量，并非双花括号插值）；<%= %> 是 EJS/JSP 模板语法；v-bind 属于 Vue 指令体系。\n\n## 例题2 · 数据流\n\nReact 中父组件向子组件传递数据的标准方式是？\n\n- A. 通过 props，如 <Child title=\"hello\" />，子组件从参数中读取\n- B. 子组件直接修改父组件的 state\n- C. 把数据挂到 window 全局对象上共享\n- D. 通过 DOM 的 dataset 属性手动读取\n\n**参考答案**　A\n\nReact 遵循单向数据流：父组件通过 props 向下传递数据，子组件以只读方式使用；子组件需要\"上报\"变化时通过父组件传下来的回调函数完成。B 违反 props 只读与状态提升原则；C、D 绕开了 React 数据流，会导致视图与数据不同步。",
+    "knowledgePoints": [
+      "react-kp-0018"
+    ],
+    "estimatedMinutes": 8,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-1",
+      "mod-react-basic-q-3"
+    ]
   },
   {
     "id": "mod-react-basic-l-2",
     "courseId": "mod-react-basic-c-1",
     "order": 2,
-    "title": "React 入门与项目实战 配置文件覆盖与属性解析",
+    "title": "状态快照与不可变更新",
     "slug": "lesson-1-2",
-    "summary": "学习多环境配置管理，利用环境变量覆盖规则进行定制开发。",
-    "contentMarkdown": "# React 入门与项目实战 配置文件覆盖与属性解析\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 配置文件覆盖与属性解析` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括useState、状态快照、批处理、不可变更新、state。",
+    "contentMarkdown": "## 例题1 · 批处理\n\n以下代码点击按钮一次后，count 的最终值是多少？\n\nconst [count, setCount] = useState(0);\nconst handleClick = () => {\n  setCount(count + 1);\n  setCount(count + 1);\n};\n\n- A. 1，因为两次调用读取的都是同一次渲染中的 count 快照 0\n- B. 2，两次 setCount 会依次累加\n- C. 0，setCount 在事件处理器中无效\n- D. 取决于浏览器，结果不确定\n\n**参考答案**　A\n\n同一次渲染中 count 是固定快照 0，两次 setCount(count + 1) 等价于两次 setCount(1)，批处理后结果为 1。若想连续累加应使用函数式更新 setCount(c => c + 1)，两次即可得到 2。C、D 说法错误，React 状态更新行为是确定的。\n\n## 例题2 · state\n\n在 React 中更新数组类型的 state，推荐的做法是？\n\n- A. 创建新数组再 set，如 setList([...list, newItem])\n- B. 直接 list.push(newItem)，React 会自动检测到变化\n- C. 修改后调用 list.refresh() 通知框架\n- D. 用 delete 操作符删除元素后调用 forceUpdate 即可\n\n**参考答案**　A\n\nReact 通过 Object.is 比较新旧 state 引用来决定是否重新渲染：直接 push 修改原数组，引用不变，组件不会更新（还会破坏 memo 等浅比较优化）。正确做法是用扩展运算符、map、filter 等生成新数组。C 的 API 不存在；D 是绕过数据流的反模式。",
+    "knowledgePoints": [
+      "react-kp-0026",
+      "react-kp-0029"
+    ],
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-7",
+      "mod-react-basic-q-10"
+    ]
   },
   {
     "id": "mod-react-basic-l-3",
     "courseId": "mod-react-basic-c-2",
     "order": 1,
-    "title": "React 入门与项目实战 API 接口规范与数据通信",
+    "title": "列表标识与组件复用",
     "slug": "lesson-2-1",
-    "summary": "掌握高性能交互接口设计，实现模块间高效、轻量的数据传输。",
-    "contentMarkdown": "# React 入门与项目实战 API 接口规范与数据通信\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 API 接口规范与数据通信` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括key、列表渲染、diff、Reconciliation、渲染原理。",
+    "contentMarkdown": "## 例题1 · diff\n\n使用 map 渲染列表时，React 要求为每个列表项提供 key 属性，其主要目的是？\n\n- A. 帮助协调算法（Reconciliation）识别元素的增删移动，实现高效且正确的复用\n- B. 为列表项提供 CSS 样式作用域\n- C. 作为组件间通信的唯一信道标识\n- D. 仅用于消除控制台警告，对行为没有实际影响\n\n**参考答案**　A\n\nkey 是 diff 算法匹配新旧元素的身份标识：稳定唯一的 key 让 React 准确判断哪些项是新增、删除或移动，避免错误复用带来的状态错乱（如输入框内容串位）。用数组下标做 key 在排序/删除场景就会触发这类 bug，因此 D 说\"没有实际影响\"是错误的；B、C 均非 key 的用途。\n\n## 例题2 · 渲染原理\n\nReact 内部将新旧虚拟 DOM 树进行对比、找出最小更新的过程被称为什么？（中文或英文术语均可）\n\n**参考答案**　协调|Reconciliation|reconciliation|diff|调和\n\n这一过程称为协调（Reconciliation），基于同层比较、类型不同直接替换、以 key 匹配列表项这三条启发式规则把树对比复杂度降到 O(n)。React 16 之后由 Fiber 架构实现，支持把协调工作切片、可中断，以保证高优先级更新（如用户输入）的响应性。",
+    "knowledgePoints": [
+      "react-kp-0046"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-4",
+      "mod-react-basic-q-24"
+    ]
   },
   {
     "id": "mod-react-basic-l-4",
     "courseId": "mod-react-basic-c-2",
     "order": 2,
-    "title": "React 入门与项目实战 核心控制器与数据校验机制",
+    "title": "表单状态与跨组件共享",
     "slug": "lesson-2-2",
-    "summary": "掌握核心控制器的异常处理、拦截器配置与入参格式合法性检查。",
-    "contentMarkdown": "# React 入门与项目实战 核心控制器与数据校验机制\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 核心控制器与数据校验机制` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括表单、受控组件、Context、状态共享。",
+    "contentMarkdown": "## 例题1 · 受控组件\n\nReact 中的\"受控组件\"（Controlled Component）指的是？\n\n- A. 表单元素的值由 React state 驱动，通过 onChange 将用户输入同步回 state\n- B. 被父组件包裹的任何子组件\n- C. 使用 ref 直接从 DOM 读取值的表单组件\n- D. 被 React.memo 包裹后不再重新渲染的组件\n\n**参考答案**　A\n\n受控组件把 value 绑定到 state、onChange 中调用 setState，使 React state 成为表单数据的唯一数据源，便于校验、联动与重置。C 描述的是非受控组件（uncontrolled，用 ref/defaultValue）；B、D 与受控概念无关。\n\n## 例题2 · 状态共享\n\n多个层级较深的组件需要共享\"当前登录用户\"信息，避免逐层传递 props 的官方方案是？\n\n- A. 使用 createContext 创建上下文，上层 Provider 提供值，深层组件用 useContext 读取\n- B. 把用户信息存入组件的 key 属性向下传递\n- C. 用全局变量保存，各组件直接 import 读取即可自动更新\n- D. 每个组件各自发请求重新获取用户信息\n\n**参考答案**　A\n\nContext 就是为解决 prop drilling 设计的：Provider 的 value 变化时，所有消费该 Context 的后代组件自动重新渲染。key 是协调算法的身份标识，不用于传数据；普通全局变量变化不会触发 React 渲染；D 造成重复请求且数据可能不一致。",
+    "knowledgePoints": [
+      "react-kp-0036",
+      "react-kp-0023"
+    ],
+    "estimatedMinutes": 12,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-8",
+      "mod-react-basic-q-9"
+    ]
   },
   {
     "id": "mod-react-basic-l-5",
     "courseId": "mod-react-basic-c-3",
     "order": 1,
-    "title": "React 入门与项目实战 缓存优化与垃圾回收调优",
+    "title": "副作用、请求与清理",
     "slug": "lesson-3-1",
-    "summary": "定位运行时的内存与缓存瓶颈，学习垃圾回收算法调优实践。",
-    "contentMarkdown": "# React 入门与项目实战 缓存优化与垃圾回收调优\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 缓存优化与垃圾回收调优` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括数据获取、useEffect、副作用清理。",
+    "contentMarkdown": "## 例题1 · useEffect\n\n组件挂载后从后端 API 拉取一次数据并渲染，规范的实现方式是？\n\n- A. 在 useEffect(() => { fetchData(); }, []) 中发起请求，结果存入 state\n- B. 在组件函数体顶层直接 await fetch(...)\n- C. 在 JSX 里内联调用 fetch 并把 Promise 直接渲染出来\n- D. 在 useState 的初始值参数里同步发起请求并等待返回\n\n**参考答案**　A\n\n数据获取属于副作用，应在 useEffect 中执行，空依赖数组保证只在挂载后请求一次，拿到数据后 setState 触发渲染。函数组件体必须是纯的且不能是 async 函数直接 await；JSX 不能渲染 Promise；useState 初始值应是同步计算，阻塞式请求会卡住渲染。\n\n## 例题2 · 副作用清理\n\n关于 useEffect 的清理函数（cleanup），下列说法正确的有？（多选）\n\n- A. 在 effect 回调中 return 一个函数即注册清理函数\n- B. 组件卸载时会执行清理函数\n- C. 依赖变化导致 effect 重新执行前，会先执行上一次的清理函数\n- D. 清理函数只会在页面关闭时执行一次\n\n**参考答案**　A、B、C\n\n清理函数用于解除订阅、清除定时器、中止请求等：它在组件卸载时执行，也在依赖变化触发下一次 effect 之前执行，保证副作用不叠加（A、B、C 正确）。D 错误：清理时机与页面关闭无关，且可能执行多次。",
+    "knowledgePoints": [
+      "react-kp-0050"
+    ],
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-12",
+      "mod-react-basic-q-18"
+    ]
   },
   {
     "id": "mod-react-basic-l-6",
     "courseId": "mod-react-basic-c-3",
     "order": 2,
-    "title": "React 入门与项目实战 可观测性日志与分布式链路监控",
+    "title": "渲染开销与优化边界",
     "slug": "lesson-3-2",
-    "summary": "配置全局日志收集管道，分析高负载服务下的运行指标波动。",
-    "contentMarkdown": "# React 入门与项目实战 可观测性日志与分布式链路监控\n          \n## 1. 概述与背景\n在进行 `React 入门与项目实战` 的开发实践中，`React 入门与项目实战 可观测性日志与分布式链路监控` 扮演着非常关键的底层支柱角色。本章节将重点解构其核心运行逻辑。\n\n> [!NOTE]\n> 实践本章前，请确保您的本地运行时版本满足模块要求的最新 LTS 标准。\n\n## 2. 核心原理与拓扑图\n其运作逻辑可以用以下三个层级来描述：\n1. **输入解析层**：捕获客户端请求参数，进行类型预校验。\n2. **处理调度层**：基于核心哈希分配算法定位工作节点，防范并发冲突。\n3. **输出回调层**：完成结果状态原子提交，清空缓存生命周期。\n\n## 3. 代码演练与实战演示\n以下是用于处理该模块逻辑的核心配置或执行程序：\n\n```javascript\n// React 入门与项目实战 生产实践示例\nconsole.log(\"Initializing React 入门与项目实战 engine...\");\nconst stats = runDiagnosis();\nconsole.log(`Diagnosis completed: ${JSON.stringify(stats)}\\n`);\n```\n\n## 4. 最佳实践避坑指南\n- 务必避免在高并发主循环中进行同步 IO 操作，容易导致 CPU 级死锁。\n- 始终为临时运行缓存设置合理的最大生命周期过期限制（TTL），防止内存泄露。\n",
-    "knowledgePoints": [],
-    "estimatedMinutes": 20
+    "summary": "研习主题包括React.memo、性能优化、渲染。",
+    "contentMarkdown": "## 例题1 · 性能优化\n\nReact.memo 的作用是什么？\n\n- A. 对组件做记忆化：props 浅比较未变化时跳过该组件的重新渲染\n- B. 把组件的计算结果缓存到 localStorage 持久化\n- C. 阻止组件内部 state 发生任何变化\n- D. 让组件脱离 React 树独立更新\n\n**参考答案**　A\n\nReact.memo 包裹的组件在父组件重渲染时会先对新旧 props 做浅比较，相等则复用上次渲染结果，常与 useCallback/useMemo 配合稳定引用型 props。它不涉及持久化存储；组件自身 state 变化仍会正常触发渲染，C 错误；D 描述不成立。\n\n## 例题2 · 渲染\n\n下列哪些手段可以减少 React 应用中不必要的重新渲染？（多选）\n\n- A. 用 React.memo 包裹纯展示型子组件\n- B. 用 useCallback/useMemo 稳定传给子组件的函数和对象引用\n- C. 把频繁变化的状态下沉到真正使用它的小组件中\n- D. 把所有状态都提升到根组件统一管理\n\n**参考答案**　A、B、C\n\nmemo 配合稳定引用能让浅比较生效跳过子树渲染；状态下沉（state colocation）缩小了更新波及范围。D 相反：状态全部放在根组件会让任何一次更新都从根开始重渲染整棵树，是典型的性能反模式——状态应放在需要它的最低公共层级。",
+    "knowledgePoints": [
+      "react-kp-0147"
+    ],
+    "estimatedMinutes": 14,
+    "practiceQuestionIds": [
+      "mod-react-basic-q-13",
+      "mod-react-basic-q-17"
+    ]
   }
 ]

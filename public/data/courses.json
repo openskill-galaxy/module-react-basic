@@ -1,71 +1,71 @@
 [
   {
     "id": "mod-react-basic-c-1",
-    "title": "React 入门与项目实战 架构原理与初始化",
+    "title": "JSX 与组件属性 / 状态快照与不可变更新",
     "slug": "course-1",
-    "summary": "深度探索 React 入门与项目实战 的设计理念、运行架构以及初始化配置引导。",
+    "summary": "例题研习覆盖JSX、基础语法、props、数据流、useState、状态快照、批处理、不可变更新。",
     "order": 1,
     "difficulty": "easy",
-    "estimatedHours": 47,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-react-basic-l-1",
       "mod-react-basic-l-2"
     ],
     "tags": [
-      "React",
-      "前端开发",
       "JSX",
-      "组件化",
-      "Hooks",
-      "React Router",
-      "Vite",
-      "GitHub Pages"
+      "基础语法",
+      "props",
+      "数据流",
+      "useState",
+      "状态快照",
+      "批处理",
+      "不可变更新",
+      "state"
     ]
   },
   {
     "id": "mod-react-basic-c-2",
-    "title": "React 入门与项目实战 核心机制与开发实战",
+    "title": "列表标识与组件复用 / 表单状态与跨组件共享",
     "slug": "course-2",
-    "summary": "掌握 React 入门与项目实战 的核心组件、API 接口调用以及本地开发调试。",
+    "summary": "例题研习覆盖key、列表渲染、diff、Reconciliation、渲染原理、表单、受控组件、Context。",
     "order": 2,
     "difficulty": "easy",
-    "estimatedHours": 47,
+    "estimatedHours": 0.4,
     "lessons": [
       "mod-react-basic-l-3",
       "mod-react-basic-l-4"
     ],
     "tags": [
-      "React",
-      "前端开发",
-      "JSX",
-      "组件化",
-      "Hooks",
-      "React Router",
-      "Vite",
-      "GitHub Pages"
+      "key",
+      "列表渲染",
+      "diff",
+      "Reconciliation",
+      "渲染原理",
+      "表单",
+      "受控组件",
+      "Context",
+      "状态共享"
     ]
   },
   {
     "id": "mod-react-basic-c-3",
-    "title": "React 入门与项目实战 高级优化与生产部署",
+    "title": "副作用、请求与清理 / 渲染开销与优化边界",
     "slug": "course-3",
-    "summary": "学习如何进行系统性能监控调优、高可用集群部署与数据存储。",
+    "summary": "例题研习覆盖数据获取、useEffect、副作用清理、React.memo、性能优化、渲染。",
     "order": 3,
     "difficulty": "easy",
-    "estimatedHours": 47,
+    "estimatedHours": 0.5,
     "lessons": [
       "mod-react-basic-l-5",
       "mod-react-basic-l-6"
     ],
     "tags": [
-      "React",
-      "前端开发",
-      "JSX",
-      "组件化",
-      "Hooks",
-      "React Router",
-      "Vite",
-      "GitHub Pages"
+      "数据获取",
+      "useEffect",
+      "副作用清理",
+      "React.memo",
+      "性能优化",
+      "渲染"
     ]
   }
 ]
